@@ -1,0 +1,7 @@
+.env
+bin/
+obj/
+target/
+__pycache__/
+*.joblib
+.DS_Store
